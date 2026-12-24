@@ -7,7 +7,7 @@ import (
 
 	"golang.org/x/sys/windows"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 // ssoAutofillHosts 返回允许自动填写登录表单的域名。只信任配置里

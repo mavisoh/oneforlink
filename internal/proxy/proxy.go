@@ -13,7 +13,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 type Dialer interface {

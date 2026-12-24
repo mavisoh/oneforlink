@@ -24,8 +24,8 @@ import (
 	"github.com/mythologyli/zju-connect/resolve"
 	"github.com/mythologyli/zju-connect/underlay"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
-	"github.com/oneforlink/oneforlink/internal/netwatch"
+	"github.com/mavisoh/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/netwatch"
 )
 
 var (

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 // TestNativeConnect is opt-in because it contacts the real gateway and needs

@@ -5,7 +5,7 @@ package edge
 
 import (
 	"unsafe"
-	"github.com/oneforlink/oneforlink/internal/webui/internal/w32"
+	"github.com/mavisoh/oneforlink/internal/webui/internal/w32"
 )
 
 func (e *Chromium) Resize() {

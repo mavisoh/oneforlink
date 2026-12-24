@@ -8,9 +8,9 @@ import (
 	"runtime"
 	"unsafe"
 
-	"github.com/oneforlink/oneforlink/internal/webui/internal/w32"
+	"github.com/mavisoh/oneforlink/internal/webui/internal/w32"
 
-	"github.com/oneforlink/oneforlink/internal/webui/webviewloader"
+	"github.com/mavisoh/oneforlink/internal/webui/webviewloader"
 	"golang.org/x/sys/windows"
 )
 

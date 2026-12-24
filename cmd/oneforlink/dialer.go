@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"net"
 
-	"github.com/oneforlink/oneforlink/internal/easyconnect"
-	"github.com/oneforlink/oneforlink/internal/proxy"
-	"github.com/oneforlink/oneforlink/internal/univpn"
-	"github.com/oneforlink/oneforlink/internal/vpn"
+	"github.com/mavisoh/oneforlink/internal/easyconnect"
+	"github.com/mavisoh/oneforlink/internal/proxy"
+	"github.com/mavisoh/oneforlink/internal/univpn"
+	"github.com/mavisoh/oneforlink/internal/vpn"
 )
 
 // serviceDialer routes each destination to the service that owns it:

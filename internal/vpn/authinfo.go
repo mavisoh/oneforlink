@@ -4,7 +4,7 @@ import (
 	atrust "github.com/mythologyli/zju-connect/client/atrust"
 	"github.com/mythologyli/zju-connect/underlay"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 type AuthKind struct {

@@ -16,7 +16,7 @@ import (
 	"github.com/mythologyli/zju-connect/service"
 	ztun "github.com/mythologyli/zju-connect/stack/tun"
 
-	"github.com/oneforlink/oneforlink/internal/tunnel"
+	"github.com/mavisoh/oneforlink/internal/tunnel"
 )
 
 // startGlobalMode 在管理员权限下为已建立的 aTrust 会话创建虚拟网卡。

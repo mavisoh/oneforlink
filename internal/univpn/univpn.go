@@ -14,9 +14,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
-	"github.com/oneforlink/oneforlink/internal/netwatch"
-	"github.com/oneforlink/oneforlink/internal/tunnel"
+	"github.com/mavisoh/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/netwatch"
+	"github.com/mavisoh/oneforlink/internal/tunnel"
 )
 
 type State string

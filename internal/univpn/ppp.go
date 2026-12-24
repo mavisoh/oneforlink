@@ -9,7 +9,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/netwatch"
+	"github.com/mavisoh/oneforlink/internal/netwatch"
 )
 
 type pppEvent struct {

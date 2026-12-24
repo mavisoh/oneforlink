@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 func TestSSOAutofillHosts(t *testing.T) {

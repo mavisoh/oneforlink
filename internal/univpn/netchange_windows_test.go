@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/netwatch"
+	"github.com/mavisoh/oneforlink/internal/netwatch"
 )
 
 // lossyRelay 夹在客户端和模拟网关之间：替网关应答回显，mute 后丢弃一切，

@@ -4,7 +4,7 @@ import (
 	"net"
 	"testing"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 func TestServerHostPort(t *testing.T) {

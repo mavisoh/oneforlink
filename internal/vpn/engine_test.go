@@ -12,7 +12,7 @@ import (
 
 	"github.com/mythologyli/zju-connect/client/atrust/auth"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/cfg"
 )
 
 func TestSessionInvalidClassification(t *testing.T) {

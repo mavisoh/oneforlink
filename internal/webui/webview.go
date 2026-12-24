@@ -12,8 +12,8 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/oneforlink/oneforlink/internal/webui/internal/w32"
-	"github.com/oneforlink/oneforlink/internal/webui/pkg/edge"
+	"github.com/mavisoh/oneforlink/internal/webui/internal/w32"
+	"github.com/mavisoh/oneforlink/internal/webui/pkg/edge"
 
 	"golang.org/x/sys/windows"
 )

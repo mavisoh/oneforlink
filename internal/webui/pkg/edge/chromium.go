@@ -10,7 +10,7 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"github.com/oneforlink/oneforlink/internal/webui/internal/w32"
+	"github.com/mavisoh/oneforlink/internal/webui/internal/w32"
 	"golang.org/x/sys/windows"
 )
 

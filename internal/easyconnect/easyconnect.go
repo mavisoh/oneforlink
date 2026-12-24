@@ -30,9 +30,9 @@ import (
 	zec "github.com/mythologyli/zju-connect/client/easyconnect"
 	"github.com/mythologyli/zju-connect/underlay"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
-	"github.com/oneforlink/oneforlink/internal/protocol"
-	"github.com/oneforlink/oneforlink/internal/tunnel"
+	"github.com/mavisoh/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/protocol"
+	"github.com/mavisoh/oneforlink/internal/tunnel"
 )
 
 type State string

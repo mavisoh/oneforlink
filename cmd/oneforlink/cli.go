@@ -18,14 +18,14 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/oneforlink/oneforlink/internal/cfg"
-	"github.com/oneforlink/oneforlink/internal/easyconnect"
-	"github.com/oneforlink/oneforlink/internal/netwatch"
-	"github.com/oneforlink/oneforlink/internal/proxy"
-	"github.com/oneforlink/oneforlink/internal/tunnel"
-	"github.com/oneforlink/oneforlink/internal/univpn"
-	"github.com/oneforlink/oneforlink/internal/vpn"
-	"github.com/oneforlink/oneforlink/internal/winui"
+	"github.com/mavisoh/oneforlink/internal/cfg"
+	"github.com/mavisoh/oneforlink/internal/easyconnect"
+	"github.com/mavisoh/oneforlink/internal/netwatch"
+	"github.com/mavisoh/oneforlink/internal/proxy"
+	"github.com/mavisoh/oneforlink/internal/tunnel"
+	"github.com/mavisoh/oneforlink/internal/univpn"
+	"github.com/mavisoh/oneforlink/internal/vpn"
+	"github.com/mavisoh/oneforlink/internal/winui"
 )
 
 func main() {

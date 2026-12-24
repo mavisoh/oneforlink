@@ -19,7 +19,7 @@ import (
 	"golang.zx2c4.com/wireguard/tun"
 	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
 
-	"github.com/oneforlink/oneforlink/internal/assets"
+	"github.com/mavisoh/oneforlink/internal/assets"
 )
 
 const MTU = 1400
