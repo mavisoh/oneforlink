@@ -1,0 +1,25 @@
+# Build outputs (never commit binaries; release exes are built from source)
+dist/
+*.exe
+*.dll
+*.syso
+# ...but vendored runtime DLLs that are part of the source tree stay:
+!internal/assets/wintun/*.dll
+!internal/webui/webviewloader/sdk/**/*.dll
+
+# Local config & session state (contains accounts / tickets)
+config.json
+session.json
+data/
+*.log
+*.log.old
+
+# SSH config backups written by --ssh-fix
+*.oneforlink.bak
+*.oneforlink.tmp
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

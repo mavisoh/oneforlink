@@ -1,0 +1,89 @@
+{
+  "auth": {
+    "autoLogin": false,
+    "casDomain": "CAS票据",
+    "casLoginUrl": "https://sso.example.edu.cn/login",
+    "mode": "cas",
+    "password": "",
+    "remember": false,
+    "ssoHosts": [
+      "sso.example.edu.cn"
+    ],
+    "username": "your-username"
+  },
+  "behavior": {
+    "autoConnect": false,
+    "autoReconnect": true,
+    "closeToTray": true,
+    "directForUnmatched": true,
+    "retryMinutes": 5,
+    "startMinimized": false,
+    "startWithWindows": false
+  },
+  "easyconnect": {
+    "autoConnect": false,
+    "enabled": false,
+    "password": "",
+    "port": 443,
+    "server": "vpn.example.edu.cn",
+    "subnets": [
+      "198.51.100.0/24"
+    ],
+    "username": "your-username"
+  },
+  "forwards": [
+    {
+      "enabled": false,
+      "listen": "127.0.0.1:19022",
+      "mode": "ssh",
+      "name": "example-ssh",
+      "sshAddr": "192.0.2.20:22",
+      "sshKey": "~/.ssh/id_ed25519",
+      "sshUser": "alice",
+      "target": "localhost:22"
+    },
+    {
+      "enabled": false,
+      "listen": "127.0.0.1:18080",
+      "name": "example-web",
+      "target": "192.0.2.10:8080"
+    }
+  ],
+  "keepalive": {
+    "dialTimeoutMs": 12000,
+    "enabled": false,
+    "intervalSec": 90,
+    "targets": [
+      "192.0.2.10:8080"
+    ]
+  },
+  "proxy": {
+    "http": "",
+    "socks": "127.0.0.1:1080"
+  },
+  "server": {
+    "address": "vpn.example.edu.cn",
+    "port": 443
+  },
+  "tun": {
+    "enabled": false
+  },
+  "tunnel": {
+    "nodeRefreshSec": 300,
+    "sessionRefreshSec": 240
+  },
+  "ui": {
+    "theme": "system"
+  },
+  "univpn": {
+    "autoConnect": false,
+    "enabled": false,
+    "password": "",
+    "port": 1701,
+    "server": "gateway.example.edu.cn",
+    "subnets": [
+      "192.0.2.0/24"
+    ],
+    "username": "your-username"
+  }
+}
