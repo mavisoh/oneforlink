@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/hero.svg" alt="OneForLink" width="100%"></p>
+<p align="center"><img src="docs/hero.png" alt="OneForLink" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg"></a>
