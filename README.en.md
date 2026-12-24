@@ -21,6 +21,27 @@ All three tunnels can be **connected at the same time** and traffic is routed pe
 
 > No school, gateway or account is preset. On first run, fill in your own institution's server and **an account you are personally authorized to use**.
 
+## ✨ Highlights
+
+> **One program, three tunnels, one entry point.** No more switching between three vendor clients and reconnecting each time — aTrust, UniVPN and EasyConnect can stay connected at the same time, with traffic routed per destination; locally there is a single entry point: the TUN adapter, the local proxies and the port forwards.
+
+| Highlight | What it means |
+|---|---|
+| 🔀 **Three tunnels in one · connected simultaneously · routed per destination** | Sangfor **aTrust** (SDP zero trust), Leagsoft **UniVPN** (native L2TPv2 + PPP — the vendor client is never started) and Sangfor **EasyConnect** (SSL VPN) live in one client. All three connect **independently, with independent state, at the same time**. Routing follows the destination: UniVPN subnets → UniVPN, EasyConnect subnets / server-pushed resources → EasyConnect, everything else → aTrust. E.g. the academic-affairs system over aTrust, the lab subnet over UniVPN and another intranet system over EasyConnect — all open at once, none kicking the others off. |
+| 🔌 **Long-lived port forwards: services on your server, usable locally** | Forward rules are **configured once, saved, and kept listening** — no re-typing `ssh -L` every time and no terminal window held open to keep a forward alive. Two modes: **plain TCP** forwards `127.0.0.1:<local port>` to an intranet target; **SSH mode** has `ssh -L` semantics — it goes through an SSH jump host and then to `localhost:<port>` on the server side, so even services that **only listen on the server's loopback and were never exposed** can be mapped out. Typical uses: open Jupyter / TensorBoard / an internal web service / a database admin page running on a Linux server in your local browser via `localhost`, for viewing or debugging; reach deeper intranet machines through a jump host; point a local IDE or debugging tool straight at a service on the server. Forwards share the same routing logic as the proxies and TUN, so they pick the right tunnel automatically; the SSH connection is reused and rebuilt if it goes stale; forwards keep working while the app sits in the tray. |
+| 🌐 **TUN mode** | A WinTun virtual adapter with split routes, so browsers and any other program can reach the intranet directly without per-app proxy settings (admin rights required; UAC prompt on start). With TUN off it falls back to local proxy + port forwards. EasyConnect TUN is experimental. |
+| 🧦 **SOCKS5 / HTTP local proxies** | When you don't want global traffic takeover, route just the browser, Git, pip, etc. through the intranet. SSH integration writes a managed block into `~/.ssh/config` (removable) so `ssh <alias>` automatically goes through the local proxy. |
+| 🔐 **SSO / CAS login + silent SIDTicket restore** | aTrust logs in through the web single-sign-on (CAS/SSO) page, and form autofill only runs on trusted SSO hosts. After login a long-lived **SIDTicket** is saved: after an app restart or a dropped session it silently exchanges the ticket for a fresh session — **no SSO page popping up again and again**; you only return to the login page when the ticket itself has expired. Saved passwords are DPAPI-encrypted for the current Windows user; if encryption fails, saving is refused — never plaintext on disk. |
+| ♻️ **Tray resident · start with Windows · auto-reconnect** | Close-to-tray, start with Windows, connect on startup and status notifications; aTrust / UniVPN watch for network changes, keep the session alive and reconnect with backoff, recovering on their own after network switches or sleep/wake where possible. |
+
+**Where it fits**
+
+- **Campus / enterprise intranets with several systems in parallel**: different systems sit behind aTrust, UniVPN and EasyConnect respectively and need to be online at the same time;
+- **Local debugging and demos of server services**: map a web service, notebook or training dashboard on a lab / data-centre Linux server to local `localhost` to open, debug or present it, even if the service only listens on loopback;
+- **Only some apps should use the intranet**: use the SOCKS5 / HTTP proxies or port forwards on demand and keep everything else direct.
+
+> ⚠️ EasyConnect is a newly added channel and **has not yet been validated against enough real gateways**: username/password login is supported (optional TOTP / SMS code), TUN is experimental; CAS/OAuth external login, client certificates and graphical captchas are not wired up yet, and proxy mode forwards TCP only. aTrust and UniVPN are the proven main channels. See "Protocol status & roadmap" below.
+
 <p align="center"><img src="docs/screenshots/dashboard.png" alt="OneForLink dashboard" width="92%"></p>
 <p align="center"><sub>Real web UI screenshot (disconnected state; all addresses are documentation examples).</sub></p>
 
