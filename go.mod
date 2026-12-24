@@ -1,4 +1,4 @@
-module github.com/oneforlink/oneforlink
+module github.com/mavisoh/oneforlink
 
 go 1.25.6
 

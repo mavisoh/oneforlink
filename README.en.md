@@ -53,7 +53,7 @@ On first run you will be told no server is configured yet: open the **aTrust / U
 Requires Windows x64 and Go ≥ 1.25.6 (see `go.mod`).
 
 ```bat
-git clone https://github.com/oneforlink/oneforlink.git
+git clone https://github.com/mavisoh/oneforlink.git
 cd oneforlink
 build.bat
 ```

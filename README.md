@@ -53,7 +53,7 @@ OneForLink 是一个 Windows 校园网 / 单位内网 VPN 客户端，把三条�
 要求：Windows x64、Go ≥ 1.25.6（见 `go.mod`）。
 
 ```bat
-git clone https://github.com/oneforlink/oneforlink.git
+git clone https://github.com/mavisoh/oneforlink.git
 cd oneforlink
 build.bat
 ```
